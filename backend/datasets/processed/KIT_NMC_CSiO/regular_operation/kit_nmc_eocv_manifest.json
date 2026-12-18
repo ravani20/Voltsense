@@ -1,0 +1,113 @@
+{
+  "dataset": "KIT NMC/C-SiO comprehensive battery aging dataset, result data v2",
+  "doi": "10.35097/1969",
+  "source_url": "https://radar.kit.edu/radar/en/dataset/CoNQplSNoVeXExyV",
+  "license": "CC BY 4.0",
+  "archive": "KIT_NMC_CSiO_result_data_v2.zip",
+  "archive_size_bytes": 333402624,
+  "archive_sha256": "5bb11e1a1d3eb5d8a13585bf32a9cfefcf34b94a488b5e0727994861f98d272e",
+  "eocv_csv_files": 240,
+  "config_csv_files": 265,
+  "eocv_rows": 1286612,
+  "distinct_cell_ids_from_filenames": 240,
+  "distinct_cells_with_valid_capacity_and_soh_target": 228,
+  "valid_capacity_and_soh_rows": 577679,
+  "rows_with_finite_soh_but_missing_or_nonpositive_capacity": 0,
+  "rows_by_cyc_condition": {
+    "0": 53268,
+    "2": 8004,
+    "1": 1225340
+  },
+  "valid_target_rows_by_cyc_condition": {
+    "2": 8004,
+    "1": 569675
+  },
+  "valid_rows_by_cell_min": 46,
+  "valid_rows_by_cell_max": 17589,
+  "nested_archive_sizes_bytes": {
+    "cell_eocv2.zip": 93167507,
+    "cfg.zip": 97252,
+    "cell_eisv2.zip": 19894633,
+    "cell_plsv2.zip": 22972041
+  },
+  "cyc_condition_labels": {
+    "0": "other",
+    "1": "regular_operation",
+    "2": "checkup"
+  },
+  "target_semantics": "KIT soh_cap: 100% at nominal capacity and 0% at the minimum capacity threshold; minimum is 40% of nominal capacity in regular operation and 50% in check-ups. Values can be negative. It is not conventional capacity retention.",
+  "model_feature_policy": [
+    "elapsed_days",
+    "num_cycles_op",
+    "num_cycles_checkup",
+    "cyc_condition",
+    "cyc_charged",
+    "age_temp",
+    "age_soc",
+    "age_chg_rate",
+    "age_dischg_rate",
+    "age_profile",
+    "v_max_target_v",
+    "v_min_target_v",
+    "i_chg_max_a",
+    "i_dischg_min_a",
+    "cyc_duration_s",
+    "ocv_est_start_v",
+    "ocv_est_end_v",
+    "t_start_deg_c",
+    "t_end_deg_c"
+  ],
+  "excluded_from_model_features": [
+    "cap_aged_est_ah",
+    "kit_soh_cap_pct",
+    "delta_q_Ah",
+    "delta_q_chg_Ah",
+    "delta_q_dischg_Ah",
+    "delta_e_Wh",
+    "delta_e_chg_Wh",
+    "delta_e_dischg_Wh",
+    "total_q_*",
+    "total_e_*",
+    "soh_imp",
+    "EIS-derived health fields"
+  ],
+  "inspected_at_utc": "2026-12-18T02:11:31.263363+00:00",
+  "exported_csv": "kit_nmc_eocv_observations.csv",
+  "exported_rows": 569675,
+  "exported_cells": 180,
+  "condition_filter": 1,
+  "exported_rows_by_cyc_condition": {
+    "1": 569675
+  },
+  "excluded_rows_during_export": {
+    "missing_or_nonpositive_cap_aged_est_Ah": 708933,
+    "filtered_by_cyc_condition": 8004
+  },
+  "target_column": "kit_soh_cap_pct",
+  "target_definition": "Dataset-native KIT soh_cap, preserving KIT threshold convention; not conventional capacity retention.",
+  "feature_columns": [
+    "elapsed_days",
+    "num_cycles_op",
+    "num_cycles_checkup",
+    "cyc_condition",
+    "cyc_charged",
+    "age_temp",
+    "age_soc",
+    "age_chg_rate",
+    "age_dischg_rate",
+    "age_profile",
+    "v_max_target_v",
+    "v_min_target_v",
+    "i_chg_max_a",
+    "i_dischg_min_a",
+    "cyc_duration_s",
+    "ocv_est_start_v",
+    "ocv_est_end_v",
+    "t_start_deg_c",
+    "t_end_deg_c"
+  ],
+  "capacity_and_target_columns_excluded_from_features": [
+    "cap_aged_est_ah",
+    "kit_soh_cap_pct"
+  ]
+}

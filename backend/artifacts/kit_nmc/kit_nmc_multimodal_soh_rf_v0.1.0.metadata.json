@@ -1,0 +1,112 @@
+{
+  "model_name": "kit_nmc_multimodal_soh_rf_v0.1.0",
+  "model_version": "0.1.0",
+  "model_type": "multimodal_soh_regression_research_candidate",
+  "target": "kit_soh_cap_pct",
+  "target_definition": "KIT-native capacity SOH; not conventional capacity retention",
+  "feature_columns": [
+    "elapsed_days",
+    "num_cycles_op",
+    "num_cycles_checkup",
+    "cyc_charged",
+    "age_temp",
+    "age_chg_rate",
+    "age_dischg_rate",
+    "age_profile",
+    "v_max_target_v",
+    "v_min_target_v",
+    "i_chg_max_a",
+    "i_dischg_min_a",
+    "cyc_duration_s",
+    "ocv_est_start_v",
+    "ocv_est_end_v",
+    "t_start_deg_c",
+    "t_end_deg_c",
+    "eis_z_ref_init_mohm",
+    "eis_z_ref_now_mohm",
+    "eis_temp_c",
+    "eis_soc_nom",
+    "eis_z_amp_high_freq_mohm",
+    "eis_z_amp_low_freq_mohm",
+    "eis_z_re_comp_mean_mohm",
+    "eis_z_im_comp_mean_mohm",
+    "pulse_r_ref_10ms_mohm",
+    "pulse_r_ref_1s_mohm",
+    "pulse_temp_c",
+    "pulse_voltage_span_v",
+    "pulse_current_span_a",
+    "pulse_mean_voltage_v",
+    "pulse_mean_current_a",
+    "eis_age_days",
+    "pulse_age_days"
+  ],
+  "excluded_target_proxies": [
+    "cap_aged_est_ah",
+    "delta_e_chg_wh",
+    "delta_e_dischg_wh",
+    "delta_e_wh",
+    "delta_q_ah",
+    "delta_q_chg_ah",
+    "delta_q_dischg_ah",
+    "kit_soh_cap_pct",
+    "soh_cap",
+    "soh_imp"
+  ],
+  "modalities": [
+    "EOCV",
+    "EIS",
+    "PULSE"
+  ],
+  "max_modality_age_days": 30.0,
+  "dataset_doi": "10.35097/1969",
+  "dataset_license": "CC BY 4.0",
+  "dataset_csv_sha256": "394084c7d6aaeb4cf9f594ee15ab5ba6731f5444f3c4fbd435f62f71b7f70c45",
+  "rows": 565638,
+  "cells": 180,
+  "cell_counts": {
+    "train": 126,
+    "validation": 27,
+    "test": 27
+  },
+  "row_counts": {
+    "train": 374931,
+    "validation": 114253,
+    "test": 76454
+  },
+  "metrics": {
+    "validation_model": {
+      "mae": 3.5344640688180933,
+      "rmse": 7.498185476535541,
+      "r2": 0.8208520003590458,
+      "rows": 114253
+    },
+    "validation_baseline": {
+      "mae": 13.026557854451614,
+      "rmse": 17.737212021246428,
+      "r2": -0.002467542169923842,
+      "rows": 114253
+    },
+    "test_model": {
+      "mae": 4.662470411604562,
+      "rmse": 8.723017938296968,
+      "r2": 0.757353582573148,
+      "rows": 76454
+    },
+    "test_baseline": {
+      "mae": 13.661079113747613,
+      "rmse": 17.733292905517622,
+      "r2": -0.0028110881689298317,
+      "rows": 76454
+    }
+  },
+  "test_mae_beats_baseline": true,
+  "status": "research_candidate_not_production_approved",
+  "limitations": [
+    "Evaluation holds out complete physical cells.",
+    "EIS/pulse features are joined using past-only observations within 30 days.",
+    "Laboratory KIT NMC/C-SiO data; pack-level field generalisation is unproven.",
+    "Research candidate only; not production-approved."
+  ],
+  "created_at_utc": "2026-12-18T05:13:00.274284+00:00",
+  "model_sha256": "caa731fb9b1a1c5a3035f1972b07bdb5bb099cbed321f0a0e379b85d2dbf7e36"
+}

@@ -1,0 +1,52 @@
+{
+  "dataset": "KIT NMC/C-SiO comprehensive battery aging dataset, result data v2",
+  "doi": "10.35097/1969",
+  "license": "CC BY 4.0",
+  "archive_sha256": "5bb11e1a1d3eb5d8a13585bf32a9cfefcf34b94a488b5e0727994861f98d272e",
+  "source_eocv_csv_sha256": "bc18abe1ae85483abd47f06cdfafd77d9bff0196361b9b9f46ababcf518bad9a",
+  "output_csv": "C:\\Users\\Ayush\\VoltSense\\backend\\datasets\\processed\\KIT_NMC_CSiO\\multimodal\\kit_nmc_multimodal_observations.csv",
+  "output_rows": 565638,
+  "output_cells": 180,
+  "target_column": "kit_soh_cap_pct",
+  "target_semantics": "KIT-native capacity SOH; not conventional capacity retention",
+  "excluded_health_proxy_fields": [
+    "cap_aged_est_ah",
+    "delta_e_chg_wh",
+    "delta_e_dischg_wh",
+    "delta_e_wh",
+    "delta_q_ah",
+    "delta_q_chg_ah",
+    "delta_q_dischg_ah",
+    "kit_soh_cap_pct",
+    "soh_cap",
+    "soh_imp"
+  ],
+  "modality_coverage": {
+    "eis_matched_rows": 565635,
+    "pulse_matched_rows": 565638,
+    "rows_with_any_modality": 565638,
+    "cells_with_any_modality": 180,
+    "eis_feature_columns": [
+      "eis_z_ref_init_mohm",
+      "eis_z_ref_now_mohm",
+      "eis_temp_c",
+      "eis_soc_nom",
+      "eis_z_amp_high_freq_mohm",
+      "eis_z_amp_low_freq_mohm",
+      "eis_z_re_comp_mean_mohm",
+      "eis_z_im_comp_mean_mohm"
+    ],
+    "pulse_feature_columns": [
+      "pulse_r_ref_10ms_mohm",
+      "pulse_r_ref_1s_mohm",
+      "pulse_temp_c",
+      "pulse_voltage_span_v",
+      "pulse_current_span_a",
+      "pulse_mean_voltage_v",
+      "pulse_mean_current_a"
+    ],
+    "max_feature_age_days": 30.0,
+    "alignment_policy": "past-only as-of join by physical cell; future EIS/pulse records are never joined"
+  },
+  "created_at_utc": "2026-12-18T05:10:49.802323+00:00"
+}

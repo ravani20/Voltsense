@@ -1,0 +1,27 @@
+{
+  "model_name": "kit_nmc_operating_anomaly_iforest_v0.1.0",
+  "model_version": "0.1.0",
+  "model_type": "unsupervised_operating_anomaly_research_candidate",
+  "feature_columns": [
+    "t_start_deg_c",
+    "t_end_deg_c",
+    "age_temp",
+    "age_soc",
+    "age_chg_rate",
+    "age_dischg_rate",
+    "cyc_duration_s"
+  ],
+  "dataset_doi": "10.35097/1969",
+  "dataset_license": "CC BY 4.0",
+  "dataset_csv_sha256": "bc18abe1ae85483abd47f06cdfafd77d9bff0196361b9b9f46ababcf518bad9a",
+  "fit_rows": 100000,
+  "contamination_parameter": 0.01,
+  "status": "exploratory_anomaly_detector_not_thermal_safety_model",
+  "created_at_utc": "2026-12-18T04:37:45.199386+00:00",
+  "limitations": [
+    "Unsupervised outlier scoring only; no labelled thermal-failure events were supplied.",
+    "Must not be interpreted as a thermal safety classifier, alarm threshold, or protection system.",
+    "Laboratory dataset distribution only; field thresholds require separate validated evidence."
+  ],
+  "model_sha256": "405b9fef5afe88ec8b4a19e8860e16db930a3900072aefdb9decb63c2956806b"
+}

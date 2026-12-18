@@ -1,0 +1,74 @@
+{
+  "model_name": "kit_nmc_degradation_50cycles_rf_v0.1.0",
+  "model_version": "0.1.0",
+  "model_type": "future_regression_research_candidate",
+  "target": "delta_kit_soh_points_next_50_cycles",
+  "feature_columns": [
+    "elapsed_days",
+    "num_cycles_op",
+    "num_cycles_checkup",
+    "cyc_charged",
+    "age_temp",
+    "age_chg_rate",
+    "age_dischg_rate",
+    "age_profile",
+    "v_max_target_v",
+    "v_min_target_v",
+    "i_chg_max_a",
+    "i_dischg_min_a",
+    "cyc_duration_s",
+    "ocv_est_start_v",
+    "ocv_est_end_v",
+    "t_start_deg_c",
+    "t_end_deg_c"
+  ],
+  "dataset_doi": "10.35097/1969",
+  "dataset_license": "CC BY 4.0",
+  "dataset_csv_sha256": "bc18abe1ae85483abd47f06cdfafd77d9bff0196361b9b9f46ababcf518bad9a",
+  "row_counts": {
+    "train": 22311,
+    "validation": 3968,
+    "test": 3872
+  },
+  "cell_counts": {
+    "train": 126,
+    "validation": 27,
+    "test": 27
+  },
+  "metrics": {
+    "validation_model": {
+      "mae": 1.5177175699362118,
+      "rmse": 3.19709895612879,
+      "r2": 0.9226650224627494,
+      "n_rows": 3968
+    },
+    "validation_mean_baseline": {
+      "mae": 6.693877404420586,
+      "rmse": 11.566970020350347,
+      "r2": -0.01228552378709602,
+      "n_rows": 3968
+    },
+    "test_model": {
+      "mae": 1.7078298651227022,
+      "rmse": 4.8089189326782105,
+      "r2": 0.7505121978854454,
+      "n_rows": 3872
+    },
+    "test_mean_baseline": {
+      "mae": 5.81142217829756,
+      "rmse": 9.681950864856647,
+      "r2": -0.011300341327612484,
+      "n_rows": 3872
+    }
+  },
+  "test_mae_beats_mean_baseline": true,
+  "status": "research_candidate_not_production_approved",
+  "created_at_utc": "2026-12-18T04:37:40.105733+00:00",
+  "limitations": [
+    "Evaluation splits hold out complete physical cells.",
+    "Laboratory KIT NMC/C-SiO protocol only; pack-level field generalisation is unproven.",
+    "Research candidate only; not production-approved."
+  ],
+  "forecast_horizon_operational_cycles": 50,
+  "model_sha256": "b9258ed7895af06a4088d46eae062f94b80062ae1235a051e0b12b2d1e487290"
+}
